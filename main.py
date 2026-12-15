@@ -14,21 +14,25 @@ print("""
 def celsius_to_fahrenheit(celsius):
     return (celsius * 9 / 5) + 32
 
-f_name = "fahrenheit"
-c_name = "celsius"
+def fahrenheit_to_celsius(fahrenheit):
+    return (fahrenheit - 32) * 5/9
 
-temp_scale = input("input a temperature scale (celsius or fahrenheit): ")
 
-if temp_scale == "celsius".lower() or temp_scale == "c".lower():
-    temp_scale = c_name
-elif temp_scale == "fahrenheit".lower() or temp_scale == "f".lower():
-    temp_scale = f_name
+
+choice = input("""
+1. Celsius to Fahrenheit
+2. Fahrenheit to Celsius
+
+Enter your choice: """)
+
+if choice == "1":
+    celsius = int(input("input a celsuis temperature: "))
+    print(f"your input: {celsius}\nconverted to: {celsius_to_fahrenheit(celsius)}")
+
+elif choice == "2":
+    fahrenheit = int(input("input a fahrenheit temperature: "))
+    print(f"your input: {fahrenheit}\nconverted to: {fahrenheit_to_celsius(fahrenheit)}")
+
 else:
-    print("there is no scale for your input")
-
-c_f_input = int(input(f"Enter temperature in {temp_scale}: "))
-
-
-print(celsius_to_fahrenheit(c_f_input))
-
+    print("there is no temperature scale that matches your choice")
 
