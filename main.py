@@ -1,3 +1,5 @@
+#--------- PRINT ASCII ART IN TERMINAL -----------
+
 print("🌡️ TEMPERATURE CONVERTER")
 print("Convert temperatures easily!")
 print("""     
@@ -11,12 +13,15 @@ print("""
             
             """)
 
+#-------- FUNCTIONS FOR TEMPERATURE -----------
+
 def celsius_to_fahrenheit(celsius):
     return (celsius * 9 / 5) + 32
 
 def fahrenheit_to_celsius(fahrenheit):
     return (fahrenheit - 32) * 5/9
 
+#---------- LOOP TO KEEP THE QUESTION REPEATING --------
 
 keep_asking = True
 while keep_asking:
@@ -26,7 +31,7 @@ while keep_asking:
     
 Enter your choice: """)
 
-
+    #------------- INTERACTION BETWEEN USER ----------
     if choice == "1":
         celsius = int(input("input a celsuis temperature: "))
         print(f"your input: {celsius}\nconverted to: {celsius_to_fahrenheit(celsius)}°C")
