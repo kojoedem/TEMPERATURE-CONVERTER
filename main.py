@@ -13,13 +13,20 @@ print("""
             
             """)
 
-#-------- FUNCTIONS FOR TEMPERATURE -----------
+#-------- this function convert celsius temperature to fahrenheit -----------
 
 def celsius_to_fahrenheit(celsius):
-    return (celsius * 9 / 5) + 32
+    fahrenheit =  (celsius * 9 / 5) + 32
+    return round(fahrenheit,2)
+
+#-------- this function convert fahrenheit temperature to celsius -----------
 
 def fahrenheit_to_celsius(fahrenheit):
-    return (fahrenheit - 32) * 5/9
+    celsius = (fahrenheit - 32) * 5/9
+    return round(celsius, 2)
+
+def kelvin_to_celsius():
+    pass
 
 #---------- LOOP TO KEEP THE QUESTION REPEATING --------
 
